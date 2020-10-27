@@ -10,4 +10,9 @@
 * ustawianie okresu trwania ankiet
 
 ## Wymagania niefunkcjonalne:
-* działanie na najpopularniejszych przegląderkach tj, Chrome, Edge, Firefox, Opera
+* działanie na komputerach osobistych i telefonach z Androidem
+
+## Technologie
+* Backend: Java
+* Frondend: Vue.js
+* DB: Azure SQL
