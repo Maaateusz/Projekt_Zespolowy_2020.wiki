@@ -11,6 +11,7 @@
 
 ## Wymagania niefunkcjonalne:
 * działanie na komputerach osobistych i telefonach z Androidem
+* dostępność 24/7
 
 ## Technologie
 * Backend: Java
