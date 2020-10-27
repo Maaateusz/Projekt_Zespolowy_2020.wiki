@@ -10,7 +10,7 @@
 * ustawianie okresu trwania ankiet
 
 ## Wymagania niefunkcjonalne:
-* działanie na komputerach osobistych i telefonach z Androidem
+* działanie na najpopularniejszych przeglądarkach tj. Chrome
 * dostępność 24/7
 
 ## Technologie
