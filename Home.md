@@ -9,10 +9,11 @@
 ## Wymagania niefunkcjonalne:
 * działanie na najpopularniejszych przeglądarkach tj. Chrome, Edge, FireFox
 * dostępność 24/7
+* REST API
 
 ## Technologie
 * Backend: 
->Java JDK 11
->Spring Boot 2.3.5
+* * Java JDK 11
+* * Spring Boot 2.3.5
 * Frondend: Vue.js 2.6
-* DB: Postgresql
+* DB: PostgreSQL
