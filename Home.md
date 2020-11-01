@@ -14,6 +14,7 @@
 * dostępność 24/7
 
 ## Technologie
-* Backend: Java
-* Frondend: Vue.js
+* Backend: Java JDK 11
+           Spring Boot 2.3.5
+* Frondend: Vue.js 2.6
 * DB: Azure SQL
