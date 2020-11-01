@@ -1,20 +1,18 @@
 # Welcome to the Projekt_Zespolowy_2020 wiki!
 
 ## Wymagania funkcjonalne:
-* tworzenie ankiet
+* tworzenie ankiety, bez możliwości modyfikacji już stworzonych ankiet
 * przeglądanie najnowszych ankiet
-* przeglądanie wyników zakończonych ankiet
-* głosowanie w ankietach
-* brak możliwości modyfikacji już stworzonych ankiet
-* anonimowe odpowiedzi na pytania, bez zapisu informacji kto jak odpowiadał
-* ustawianie okresu trwania ankiet
+* przeglądanie wyników zakończonej ankiety
+* głosowanie w ankietach, anonimowe odpowiedzi na pytania, bez zapisu informacji kto jak odpowiadał
 
 ## Wymagania niefunkcjonalne:
-* działanie na najpopularniejszych przeglądarkach tj. Chrome
+* działanie na najpopularniejszych przeglądarkach tj. Chrome, Edge, FireFox
 * dostępność 24/7
 
 ## Technologie
-* Backend: Java JDK 11
-           Spring Boot 2.3.5
+* Backend: 
+>Java JDK 11
+>Spring Boot 2.3.5
 * Frondend: Vue.js 2.6
-* DB: Azure SQL
+* DB: Postgresql
