@@ -10,10 +10,10 @@
 * działanie na najpopularniejszych przeglądarkach tj. Chrome, Edge, FireFox
 * dostępność 24/7
 * REST API
+* Repozutorium na GitHub
+* Hosting w chmurze Heroku
 
 ## Technologie
-* Backend: 
-* * Java JDK 11
-* * Spring Boot 2.3.5
+* Backend: Java, JDK 11, Spring Boot 2.3, Maven 3.6
 * Frondend: Vue.js 2.6
 * DB: PostgreSQL
