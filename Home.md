@@ -16,4 +16,4 @@
 ## Technologie
 * Backend: Java, JDK 11, Spring Boot 2.3, Maven 3.6
 * Frondend: Vue.js 2.6
-* DB: PostgreSQL
+* Database: PostgreSQL
