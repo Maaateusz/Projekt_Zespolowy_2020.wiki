@@ -1,22 +1,30 @@
 # Welcome to the Projekt_Zespolowy_2020 wiki!
 
 ## Wymagania funkcjonalne:
-* tworzenie ankiety, bez możliwości modyfikacji już stworzonych ankiet
-* przeglądanie najnowszych ankiet
+* możliwość tworzenia ankiet (z ograniczeniem na jedną osobę korzystającą z przeglądarki do 3 ankiet dziennie)
+* ustalanie daty zakończenia ankiety (z ograniczeniem do 28 dni)
+* brak możliwości modyfikacji już stworzonych ankiet (ze względu na brak możliwości tworzenia kont użytkownika)
+* głosowanie w ankietach: anonimowe odpowiedzi na pytania, bez zapisu informacji kto jak odpowiadał
+* przedstawianie wyników w postaci wykresów kołowych, słupkowych itp.
+* przeglądanie najnowszych ankiet (na specjalnej podstronie)
+* przeglądanie wyników trwającej ankiety (analiza na bieżąco)
 * przeglądanie wyników zakończonej ankiety
-* przeglądanie wyników trwającej ankiety
-* głosowanie w ankietach, anonimowe odpowiedzi na pytania, bez zapisu informacji kto jak odpowiadał
-* wersja w języku polskim i angielskim
+* przechowywanie ankiet zarchiwizowanych (zakończonych) do miesiąca po ich zakończeniu
+* możliwość pobrania wyników zakończonej ankiety do momentu jej usunięcia z bazy danych
+* wersja strony zarówno w języku polskim jak i angielskim
 
 ## Wymagania niefunkcjonalne:
-* działanie na najpopularniejszych przeglądarkach tj. Chrome, Edge, FireFox
-* dostępność 24/7
+* działanie na najpopularniejszych przeglądarkach tj. Chrome, Edge, Firefox
+* dostępność dla użytkownika 24 godziny przez 7 dni w tygodniu
+* maksymalna liczba użytkowników korzystających jednocześnie ze strony: 200
+* szybkość reakcji aplikacji na zapytania: ankiety tworzone są automatycznie i umieszczane na stronie
+* wyniki ankiet przekazywane w formie PDF
 * REST API
-* Repozutorium na GitHub
-* Hosting w chmurze Heroku
-* Użytkownik zapamiętywany po połączeniu odcisku palca przeglądarki i IP
+* repozytorium na GitHub
+* hosting w chmurze Heroku
+* użytkownik zapamiętywany po połączeniu odcisku palca przeglądarki/IP
 
 ## Technologie
 * Backend: Java, JDK 11, Spring Boot 2.3, Maven 3.6
-* Frondend: Vue.js 2.6
+* Frontend: Vue.js 2.6
 * Database: PostgreSQL
