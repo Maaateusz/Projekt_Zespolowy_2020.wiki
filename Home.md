@@ -14,17 +14,17 @@
 * po miesiącu od zakończenia ankiety wszystkie dane z nią powiązane zostaną usunięte 
 * możliwość pobrania wyników zakończonej ankiety do momentu jej usunięcia z bazy danych
 * wersja strony zarówno w języku polskim jak i angielskim
+* możliwość wygenerowania wyników ankiety w pliku PDF
 
 ## Wymagania niefunkcjonalne:
-* działanie na najpopularniejszych przeglądarkach tj. Chrome, Edge, Firefox
+* działanie na najpopularniejszych przeglądarkach tj. Chrome, Edge, FireFox
 * dostępność dla użytkownika 24 godziny przez 7 dni w tygodniu
-* maksymalna liczba użytkowników korzystających jednocześnie ze strony: 200
+* maksymalnie 200 użytkowników korzystających jednocześnie ze strony
 * szybkość reakcji aplikacji na zapytania: ankiety tworzone są automatycznie i umieszczane na stronie
-* wyniki ankiet przekazywane w formie PDF
 * REST API
 * repozytorium na GitHub
 * hosting w chmurze Heroku
-* użytkownik zapamiętywany po połączeniu odcisku palca przeglądarki/IP
+* użytkownik zapamiętywany (identyfikowany) po połączeniu odcisku palca przeglądarki i IP
 
 ## Technologie
 * Backend: Java, JDK 11, Spring Boot 2.3, Maven 3.6
