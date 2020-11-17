@@ -44,3 +44,6 @@
 * Siatka jednokrotnego wyboru (wybór jednej odpowiedzi w pytaniu)
 * Ocena (odpowiedź na pytanie przez zaznaczenie odpowiedniej liczby gwiazdek)
 * Suwak (odpowiedź na pytanie przez przesunięcie na odpowiednią wartość)
+![Typy odpowiedzi](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/typy_odpowiedzi.png)
+## Przykład odpowiedzi typu Skala w DB
+![Skala](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Skala_w_DB.png)
