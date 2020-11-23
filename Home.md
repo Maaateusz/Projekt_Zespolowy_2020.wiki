@@ -36,15 +36,10 @@
 
 ## Pytania
 ### Typ pytania:
-* Jednokrotnego wyboru (wybór spośród określonych opcji, możliwe jest zaznaczenie tylko jednej opcji)
-* Wielokrotnego wyboru (pola wyboru; wybór spośród określonych opcji, możliwe jest zaznaczenie wielu opcji)
-### Typ odpowiedzi:
-* Skala liniowa (odpowiedź na pytanie przez zaznaczenie wartości na skali, skala może zaczynać się od 0 lub 1)
+* Skala (odpowiedź na pytanie przez zaznaczenie wartości na skali, skala może zaczynać się od 0 lub 1)
 * Siatka pól wyboru (wybór jednej lub wielu odpowiedzi w pytaniu)
 * Siatka jednokrotnego wyboru (wybór jednej odpowiedzi w pytaniu)
 * Ocena (odpowiedź na pytanie przez zaznaczenie odpowiedniej liczby gwiazdek)
 * Suwak (odpowiedź na pytanie przez przesunięcie na odpowiednią wartość)
 
 ![Typy odpowiedzi](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/typy_odpowiedzi.png)
-## Przykład odpowiedzi typu Skala w DB
-![Skala](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Skala_w_DB.png)
