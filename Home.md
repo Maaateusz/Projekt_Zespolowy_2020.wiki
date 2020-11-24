@@ -35,10 +35,9 @@
 ![Diagram Encji](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Diagram%20Encji.png)
 
 ## Pytania
-### Typ pytania:
+### Typy pytań:
 * Skala (odpowiedź na pytanie przez zaznaczenie wartości na skali, skala może zaczynać się od 0 lub 1)
-* Siatka pól wyboru (wybór jednej lub wielu odpowiedzi w pytaniu)
-* Siatka jednokrotnego wyboru (wybór jednej odpowiedzi w pytaniu)
+* Siatka pól wyboru (wybór jednej lub wielu odpowiedzi w pytaniu) / Siatka jednokrotnego wyboru (wybór jednej odpowiedzi w pytaniu)
 * Ocena (odpowiedź na pytanie przez zaznaczenie odpowiedniej liczby gwiazdek)
 * Suwak (odpowiedź na pytanie przez przesunięcie na odpowiednią wartość)
 
