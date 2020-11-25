@@ -32,7 +32,7 @@
 * Database: PostgreSQL
 
 ## Diagram Encji
-![Diagram Encji](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Diagram%20Encji.png)
+![Diagram Encji](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/Diagram%20Encji.png)
 
 ## Pytania
 ### Typy pytań:
@@ -41,4 +41,4 @@
 * Ocena (odpowiedź na pytanie przez zaznaczenie odpowiedniej liczby gwiazdek)
 * Suwak (odpowiedź na pytanie przez przesunięcie na odpowiednią wartość)
 
-![Typy odpowiedzi](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/typy_odpowiedzi.png)
+![Typy odpowiedzi](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/typy_odpowiedzi.png)
