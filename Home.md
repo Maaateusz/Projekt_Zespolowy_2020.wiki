@@ -31,9 +31,6 @@
 * Frontend: Vue.js 2.6
 * Database: PostgreSQL
 
-## Diagram Encji
-![Diagram Encji](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/Diagram%20Encji.png)
-
 ## Pytania
 ### Typy pytań:
 * Skala (odpowiedź na pytanie przez zaznaczenie wartości na skali, skala może zaczynać się od 0 lub 1)
@@ -42,3 +39,26 @@
 * Suwak (odpowiedź na pytanie przez przesunięcie na odpowiednią wartość)
 
 ![Typy odpowiedzi](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/typy_odpowiedzi.png)
+
+## Diagram Encji
+![Diagram Encji](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/Diagram%20Encji.png)
+
+## DB
+* Joined Strategy
+`
+@Entity
+@Inheritance(strategy=InheritanceType.JOINED)
+@DiscriminatorColumn(name="Typ_Pytania",discriminatorType=DiscriminatorType.STRING)
+public abstract class Pytanie  {
+    @Id
+    private Long id;     
+    private String name;   
+}
+ 
+@Entity
+@DiscriminatorValue("Ocena")
+public class Ocena extends Pytanie{
+      private int min;
+      private int max;
+}
+`
