@@ -49,16 +49,31 @@
 @Entity
 @Inheritance(strategy=InheritanceType.JOINED)
 @DiscriminatorColumn(name="Typ_Pytania",discriminatorType=DiscriminatorType.STRING)
-public abstract class Pytanie  {
+public abstract class Pytanie {
     @Id
     private Long id;     
     private String name;   
+    ...
 }
  
 @Entity
 @DiscriminatorValue("Ocena")
-public class Ocena extends Pytanie{
+public class Ocena extends Pytanie {
       private int min;
       private int max;
+      ...
 }
+```
+
+```SQL
+CREATE TABLE Pytanie(
+    id INTEGER,
+    tresc VARCHAR,
+    primary key id
+);
+
+CREATE TABLE Ocena(
+    min INTEGER,
+    max INTEGER
+) INHERITS (OSOBA);
 ```
