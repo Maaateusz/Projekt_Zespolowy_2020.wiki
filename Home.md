@@ -45,7 +45,8 @@
 
 ## DB
 * Joined Strategy
-`@Entity
+```java
+@Entity
 @Inheritance(strategy=InheritanceType.JOINED)
 @DiscriminatorColumn(name="Typ_Pytania",discriminatorType=DiscriminatorType.STRING)
 public abstract class Pytanie  {
@@ -59,4 +60,5 @@ public abstract class Pytanie  {
 public class Ocena extends Pytanie{
       private int min;
       private int max;
-}`
+}
+```
