@@ -40,8 +40,21 @@
 
 ![Typy odpowiedzi](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/typy_odpowiedzi.png)
 
-## Diagram Encji
+## Diagram encji
 ![Diagram Encji](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/Diagram%20Encji.png)
+
+## Diagram przypadków użycia
+![Diagram przypadków użycia](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/diagramprzypadkowuzycia.png)
+
+## Diagramy aktywności
+### Tworzenie ankiety
+![Diagram tworzenia ankiety](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/diagramaktywnosci_tworzenieankiet.png)
+
+### Oddawanie głosu
+![Diagram oddawania głosu](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/diagramaktywnosci_oddawanieglosu.png)
+
+### Pobieranie wyników w formie PDF
+![Diagram pobierania wyników](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/diagramaktywnosci_pobraniewynikow.png)
 
 ## Joined Strategy / Table per subclass / 
 * Java
