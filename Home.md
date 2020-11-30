@@ -43,7 +43,7 @@
 ## Diagram Encji
 ![Diagram Encji](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/Diagram%20Encji.png)
 
-## Joined Strategy
+## Joined Strategy / Table per subclass / 
 * Java
 ```java
 @Entity
