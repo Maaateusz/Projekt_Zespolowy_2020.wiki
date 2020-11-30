@@ -44,7 +44,28 @@
 ![Diagram Encji](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/Diagram%20Encji.png)
 
 ## Joined Strategy / Table per subclass
-* Java
+
+PostgreSQL
+```PLpgSQL
+CREATE TABLE Pytanie(
+    id INTEGER,
+    tresc VARCHAR,
+    primary key id
+);
+
+CREATE TABLE Ocena(
+    min INTEGER,
+    max INTEGER,
+    typ ENUM
+) INHERITS (Pytanie);
+
+CREATE TABLE Skala(
+    left VARCHAR,
+    right VARCHAR
+) INHERITS (Pytanie);
+```
+
+Java
 ```java
 @Entity
 @Inheritance(strategy=InheritanceType.JOINED)
@@ -76,25 +97,6 @@ public class Skalaextends Pytanie {
 }
 ```
 
-* PostgreSQL
-```PLpgSQL
-CREATE TABLE Pytanie(
-    id INTEGER,
-    tresc VARCHAR,
-    primary key id
-);
-
-CREATE TABLE Ocena(
-    min INTEGER,
-    max INTEGER,
-    typ ENUM
-) INHERITS (Pytanie);
-
-CREATE TABLE Skala(
-    left VARCHAR,
-    right VARCHAR
-) INHERITS (Pytanie);
-```
 ## Diagram przypadków użycia
 ![Diagram przypadków użycia](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/diagramprzypadkowuzycia.png)
 
