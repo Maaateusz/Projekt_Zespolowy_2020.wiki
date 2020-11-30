@@ -34,7 +34,7 @@
 ## Pytania
 ### Typy pytań:
 * Skala (odpowiedź na pytanie przez zaznaczenie wartości na skali, skala może zaczynać się od 0 lub 1)
-* Siatka pól wyboru (wybór jednej lub wielu odpowiedzi w pytaniu) / Siatka jednokrotnego wyboru (wybór jednej odpowiedzi w pytaniu)
+* Wielokrotny wybór (wybór jednej lub wielu odpowiedzi w pytaniu) / Jednokrotny wybór (wybór jednej odpowiedzi w pytaniu)
 * Ocena (odpowiedź na pytanie przez zaznaczenie odpowiedniej liczby gwiazdek)
 * Suwak (odpowiedź na pytanie przez przesunięcie na odpowiednią wartość)
 
@@ -43,25 +43,12 @@
 ## Diagram encji
 ![Diagram Encji](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/Diagram%20Encji.png)
 
-## Diagram przypadków użycia
-![Diagram przypadków użycia](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/diagramprzypadkowuzycia.png)
-
-## Diagramy aktywności
-### Tworzenie ankiety
-![Diagram tworzenia ankiety](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/diagramaktywnosci_tworzenieankiet.png)
-
-### Oddawanie głosu
-![Diagram oddawania głosu](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/diagramaktywnosci_oddawanieglosu.png)
-
-### Pobieranie wyników w formie PDF
-![Diagram pobierania wyników](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/diagramaktywnosci_pobraniewynikow.png)
-
-## Joined Strategy / Table per subclass / 
+## Joined Strategy / Table per subclass
 * Java
 ```java
 @Entity
 @Inheritance(strategy=InheritanceType.JOINED)
-@DiscriminatorColumn(name="Typ_Pytania",discriminatorType=DiscriminatorType.STRING)
+@DiscriminatorColumn(name="Discriminator", discriminatorType=DiscriminatorType.STRING)
 public abstract class Pytanie {
     @Id
     private Long id;     
@@ -74,12 +61,23 @@ public abstract class Pytanie {
 public class Ocena extends Pytanie {
       private int min;
       private int max;
+      private ENUM typ;
+      ...
+}
+
+@Entity
+@DiscriminatorValue("Skala")
+public class Skalaextends Pytanie {
+      private int min;
+      private int max;
+      private String left;
+      private String right;
       ...
 }
 ```
 
 * PostgreSQL
-```C
+```PLpgSQL
 CREATE TABLE Pytanie(
     id INTEGER,
     tresc VARCHAR,
@@ -88,6 +86,24 @@ CREATE TABLE Pytanie(
 
 CREATE TABLE Ocena(
     min INTEGER,
-    max INTEGER
-) INHERITS (OSOBA);
+    max INTEGER,
+    typ ENUM
+) INHERITS (Pytanie);
+
+CREATE TABLE Skala(
+    left VARCHAR,
+    right VARCHAR
+) INHERITS (Pytanie);
 ```
+## Diagram przypadków użycia
+![Diagram przypadków użycia](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/diagramprzypadkowuzycia.png)
+
+## Diagramy aktywności
+### Tworzenie ankiety
+![Diagram tworzenia ankiety](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/diagramaktywnosci_tworzenieankiet.png)
+
+### Oddawanie głosu
+![Diagram oddawania głosu](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/diagramaktywnosci_oddawanieglosu.png)
+
+### Pobieranie wyników w formie PDF
+![Diagram pobierania wyników](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/diagramaktywnosci_pobraniewynikow.png)
