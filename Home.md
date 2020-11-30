@@ -43,8 +43,8 @@
 ## Diagram Encji
 ![Diagram Encji](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/Diagram%20Encji.png)
 
-## DB
-* Joined Strategy
+## Joined Strategy
+* Java
 ```java
 @Entity
 @Inheritance(strategy=InheritanceType.JOINED)
@@ -65,7 +65,8 @@ public class Ocena extends Pytanie {
 }
 ```
 
-```SQL
+* PostgreSQL
+```C
 CREATE TABLE Pytanie(
     id INTEGER,
     tresc VARCHAR,
