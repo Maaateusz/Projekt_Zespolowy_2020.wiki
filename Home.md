@@ -44,57 +44,30 @@
 ![Diagram Encji](https://github.com/Maaateusz/Projekt_Zespolowy_2020/blob/main/Documentation/Diagram%20Encji.png)
 
 ## Joined Strategy / Table per subclass
-
-PostgreSQL
-```PLpgSQL
-CREATE TABLE Pytanie(
-    id INTEGER,
-    tresc VARCHAR,
-    primary key id
-);
-
-CREATE TABLE Ocena(
-    min INTEGER,
-    max INTEGER,
-    typ ENUM
-) INHERITS (Pytanie);
-
-CREATE TABLE Skala(
-    left VARCHAR,
-    right VARCHAR
-) INHERITS (Pytanie);
-```
-
 Java
 ```java
 @Entity
-@Inheritance(strategy=InheritanceType.JOINED)
-@DiscriminatorColumn(name="Discriminator", discriminatorType=DiscriminatorType.STRING)
-public abstract class Pytanie {
+@Inheritance(strategy = InheritanceType.JOINED)
+@DiscriminatorColumn(name = "Discriminator", discriminatorType = DiscriminatorType.STRING)
+public abstract class Question {
+
     @Id
-    private Long id;     
-    private String name;   
-    ...
-}
- 
-@Entity
-@DiscriminatorValue("Ocena")
-public class Ocena extends Pytanie {
-      private int min;
-      private int max;
-      private ENUM typ;
-      ...
-}
+    @GeneratedValue(strategy = GenerationType.AUTO)
+    private Integer id;
+    private String content;
+    private ArrayList<Integer> votes;
+    private Integer sum;
+...
 
 @Entity
-@DiscriminatorValue("Skala")
-public class Skalaextends Pytanie {
-      private int min;
-      private int max;
-      private String left;
-      private String right;
-      ...
-}
+@DiscriminatorValue("Slider")
+@PrimaryKeyJoinColumn(name = "id")
+public class Slider extends Question {
+
+    private Integer value_min;
+    private Integer value_max;
+    private Integer interval;
+...
 ```
 
 ## Diagram przypadków użycia
